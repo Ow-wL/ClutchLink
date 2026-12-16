@@ -9,7 +9,7 @@ namespace NetPulse.Core.Update;
 /// </summary>
 public static class UpdateSource
 {
-    /// <summary>Ow-wL/NetPulse의 저장소 ID (2026-11-26 <c>GET /repos/Ow-wL/NetPulse</c>)</summary>
+    /// <summary>Ow-wL/ClutchLink(옛 이름 NetPulse)의 저장소 ID (2026-11-26 <c>GET /repos/Ow-wL/NetPulse</c>)</summary>
     public const long RepoId = 1456928189;
 
     public const string ApiHost = "api.github.com";
