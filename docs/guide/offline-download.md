@@ -8,7 +8,7 @@
 
 ## 다른 기기에서 받아 옮기기
 
-1. 인터넷이 되는 다른 PC에서 [Releases](https://github.com/Ow-wL/NetPulse/releases)의 파일을 받습니다.
+1. 인터넷이 되는 다른 PC에서 [Releases](https://github.com/Ow-wL/ClutchLink/releases)의 파일을 받습니다.
 2. USB 메모리 등으로 옮깁니다.
 3. 받은 파일이 맞는지 보려면 같은 Release의 `SHA256SUMS.txt`와 비교합니다 (PowerShell: `Get-FileHash 파일이름`).
 

@@ -158,7 +158,7 @@ $html = New-Object Text.StringBuilder
 [void]$html.Append("<title>ClutchLink 도움말</title>`n<style>`n$css</style>`n</head>`n<body>`n<main>`n")
 [void]$html.Append("<nav aria-label=""차례""><strong>차례</strong><ul>$toc</ul></nav>`n")
 [void]$html.Append($body.ToString())
-[void]$html.Append("<footer>ClutchLink $(ConvertTo-Html $Version) 도움말. 인터넷 없이 볼 수 있는 사본입니다. 최신 설명서: <a href=""https://github.com/Ow-wL/NetPulse/tree/main/docs/guide"">https://github.com/Ow-wL/NetPulse/tree/main/docs/guide</a></footer>`n")
+[void]$html.Append("<footer>ClutchLink $(ConvertTo-Html $Version) 도움말. 인터넷 없이 볼 수 있는 사본입니다. 최신 설명서: <a href=""https://github.com/Ow-wL/ClutchLink/tree/main/docs/guide"">https://github.com/Ow-wL/ClutchLink/tree/main/docs/guide</a></footer>`n")
 [void]$html.Append("</main>`n</body>`n</html>`n")
 $text = $html.ToString().Replace("`r`n", "`n")
 [IO.File]::WriteAllText($Out, $text, (New-Object Text.UTF8Encoding($false)))

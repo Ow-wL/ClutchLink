@@ -32,7 +32,7 @@ ClutchLink(이전 이름: NetPulse)는 Windows 11에서 **게임하는 동안 �
 
 ## 받기와 실행
 
-[Releases](https://github.com/Ow-wL/NetPulse/releases)에서 아래 중 하나를 받습니다. 모두 같은 앱입니다.
+[Releases](https://github.com/Ow-wL/ClutchLink/releases)에서 아래 중 하나를 받습니다. 모두 같은 앱입니다.
 
 | 파일 | 이럴 때 |
 | --- | --- |
@@ -74,8 +74,8 @@ ClutchLink를 처음 실행하고 사용 조건에 동의하면 NetPulse의 설�
 필요한 것: Windows 11, `global.json`에 적힌 .NET SDK, 설치 파일을 만들 [Inno Setup](https://jrsoftware.org/isinfo.php) 6.4.3 ([build/installer](build/installer/README.md)).
 
 ```powershell
-git clone https://github.com/Ow-wL/NetPulse.git
-cd NetPulse
+git clone https://github.com/Ow-wL/ClutchLink.git
+cd ClutchLink
 ./build/build.ps1
 ```
 

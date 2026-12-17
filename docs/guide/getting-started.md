@@ -2,7 +2,7 @@
 
 ## 받기
 
-[Releases](https://github.com/Ow-wL/NetPulse/releases)에서 아래 셋 중 하나를 받습니다. 셋 다 같은 앱입니다.
+[Releases](https://github.com/Ow-wL/ClutchLink/releases)에서 아래 셋 중 하나를 받습니다. 셋 다 같은 앱입니다.
 
 | 파일 | 이럴 때 |
 | --- | --- |

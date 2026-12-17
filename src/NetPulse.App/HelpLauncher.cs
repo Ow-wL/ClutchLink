@@ -14,7 +14,7 @@ namespace NetPulse.App;
 public static class HelpLauncher
 {
     public const string FileName = "도움말.html";
-    public const string GuideUrl = "https://github.com/Ow-wL/NetPulse/tree/main/docs/guide";
+    public const string GuideUrl = "https://github.com/Ow-wL/ClutchLink/tree/main/docs/guide";
 
     /// <summary>실행 파일 옆의 도움말 파일 (없으면 null).</summary>
     public static string? HelpFile()
